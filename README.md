@@ -62,3 +62,4 @@ Faylda parol, kalit, telefon raqami yoki haqiqiy ism yo‘q. Faqat to‘qima ma�
 - Sherik fikri: ism maydoniga faqat harf yozilsin
 - Mening o‘zgarishim va qayta tekshiruv: ism maydoni faqat harf qabul qiladigan qilindi; ikkala tekshiruv qayta o‘tkazildi, natijalar mos keldi
 - Qaysi agent: Claude
+- Onlayn havola: https://ezozaazamova-netizen.github.io/Yuna-and-Hana-/
